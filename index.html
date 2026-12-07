@@ -1,458 +1,863 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistema Central TIC — Cálculo Vectorial y Evaluación Lógica-Fiscal</title>
+
+    <meta name="description" content="SimuVector-TIC: Sistema de Cálculo Geométrico-Vectorial y Evaluador de Impuestos Tecnológicos mediante Operaciones Lógicas.">
+
+    <meta name="theme-color" content="#050b18">
+
+    <title>SimuVector-TIC | Proyecto Integrador</title>
+
     <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <header>
-        <span class="badge-header">ITSOEH &bull; Ingeniería en TIC (1ºB)</span>
-        <h1>Sistema Central TIC — Cálculo Vectorial y Evaluación Lógica-Fiscal</h1>
-        <p>Proyecto Integrador de Primer Semestre | Desarrollo Modular en Java y Control de Versiones en GitHub</p>
+
+    <!-- ENCABEZADO -->
+
+    <header id="inicio">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                SISTEMA TECNOLÓGICO INTEGRADOR · 2026
+            </span>
+
+            <h1>SimuVector-TIC</h1>
+
+            <div class="hero-line"></div>
+
+            <p class="hero-description">
+                Sistema de Cálculo Geométrico-Vectorial y Evaluador
+                de Impuestos Tecnológicos mediante Operaciones Lógicas.
+            </p>
+
+            <p class="hero-subtitle">
+                INGENIERÍA EN TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIONES
+            </p>
+
+            <div class="hero-info">
+                <span>PRIMER SEMESTRE</span>
+                <span>GRUPO 1B</span>
+                <span>ITSOEH</span>
+            </div>
+
+            <a href="#resumen" class="hero-button">
+                EXPLORAR PROYECTO ↓
+            </a>
+
+        </div>
+
     </header>
 
+
+    <!-- NAVEGACIÓN -->
+
     <nav class="navbar">
-        <ul>
-            <li><a href="#objetivo">Objetivo</a></li>
-            <li><a href="#problematica">Problemática</a></li>
-            <li><a href="#metodologia">Metodología</a></li>
-            <li><a href="#integrantes">Integrantes</a></li>
-            <li><a href="#desarrollo-pruebas">Código y Corridas</a></li>
-            <li><a href="#resultados">Resultados</a></li>
-            <li><a href="#conclusion">Conclusión</a></li>
-        </ul>
+
+        <a href="#inicio" class="nav-logo">
+            SV<span>TIC</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#resumen">Inicio</a>
+            <a href="#introduccion">Introducción</a>
+            <a href="#solucion">Módulos</a>
+            <a href="#objetivos">Objetivos</a>
+            <a href="#alcance">Alcance</a>
+            <a href="#marco-teorico">Marco teórico</a>
+            <a href="#metodologia">Metodología</a>
+            <a href="#integrantes">Integrantes</a>
+            <a href="#documentacion">Documentación</a>
+        </div>
+
     </nav>
 
+
     <main>
-        <section id="objetivo">
-            <h2>Objetivo</h2>
+
+        <!-- 01. RESUMEN EJECUTIVO -->
+
+        <section id="resumen">
+
+            <span class="section-number">01 / DESCRIPCIÓN GENERAL</span>
+
+            <h2>Resumen ejecutivo</h2>
+
             <p>
-                Desarrollar e implementar dos soluciones modulares en lenguaje Java que automaticen el cálculo 
-                de desplazamientos y distancias euclidianas en el plano cartesiano bidimensional, así como la 
-                determinación de tasas impositivas (IVA) mediante reglas formales de lógica proposicional, 
-                integrando el desarrollo colaborativo y el control de versiones distribuido en GitHub.
+                El proyecto integrador SimuVector-TIC consiste en el desarrollo
+                de un programa en Java que reúne procedimientos matemáticos
+                y operaciones lógicas en una sola aplicación.
             </p>
+
+            <p>
+                El sistema cuenta con dos módulos: uno destinado a calcular
+                incrementos y magnitudes de vectores entre dos puntos del
+                plano cartesiano, y otro enfocado en determinar los impuestos
+                aplicables a equipos tecnológicos mediante condiciones lógicas.
+            </p>
+
+            <p>
+                Su elaboración permite aplicar los conocimientos de Cálculo
+                Diferencial, Matemáticas Discretas, Fundamentos de Programación,
+                Taller de Ética y Fundamentos de Investigación.
+            </p>
+
+            <div class="stats-grid">
+
+                <article class="stat-card">
+                    <span class="stat-icon">01</span>
+                    <h3>Geometría</h3>
+                    <p>Cálculo vectorial</p>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-icon">02</span>
+                    <h3>Lógica</h3>
+                    <p>Operaciones booleanas</p>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-icon">03</span>
+                    <h3>Java</h3>
+                    <p>Desarrollo de software</p>
+                </article>
+
+                <article class="stat-card">
+                    <span class="stat-icon">04</span>
+                    <h3>Seis D</h3>
+                    <p>Metodología de desarrollo</p>
+                </article>
+
+            </div>
+
         </section>
+
+
+        <!-- 02. INTRODUCCIÓN -->
+
+        <section id="introduccion">
+
+            <span class="section-number">02 / CONTEXTO</span>
+
+            <h2>Introducción</h2>
+
+            <p>
+                La programación es una herramienta que permite resolver
+                problemas mediante procesos automatizados, facilitando
+                la realización de operaciones matemáticas y la toma de decisiones.
+            </p>
+
+            <p>
+                A partir de esta idea surge SimuVector-TIC, un proyecto que
+                busca integrar los conocimientos adquiridos durante el primer
+                semestre de Ingeniería en Tecnologías de la Información
+                y Comunicaciones.
+            </p>
+
+            <p>
+                El programa está desarrollado en Java y cuenta con dos módulos
+                principales: el cálculo geométrico-vectorial y la evaluación
+                de impuestos mediante lógica proposicional.
+            </p>
+
+            <p>
+                Asimismo, se utiliza el modelo de las seis D como guía para
+                organizar el desarrollo del proyecto, desde la identificación
+                del problema hasta la documentación.
+            </p>
+
+        </section>
+
+
+        <!-- 03. PLANTEAMIENTO DEL PROBLEMA -->
 
         <section id="problematica">
-            <h2>Problemática</h2>
+
+            <span class="section-number">03 / PROBLEMÁTICA</span>
+
+            <h2>Planteamiento del problema</h2>
+
             <p>
-                En las áreas de ingeniería y administración tecnológica, la realización manual de cálculos 
-                geométricos repetitivos (como incrementos cartesianos y magnitudes vectoriales) y la aplicación 
-                de criterios fiscales diferenciados según perfiles de usuario suelen generar errores humanos de 
-                cálculo, inconsistencias en la validación de datos y pérdida de tiempo operativo. Por ello, se 
-                requiere contar con herramientas de consola confiables que validen las entradas del usuario y 
-                apliquen fórmulas matemáticas y tablas de verdad de manera exacta.
+                La realización manual de operaciones matemáticas y evaluaciones
+                lógicas puede ocasionar errores y consumir tiempo,
+                especialmente cuando se requiere repetir los procedimientos.
             </p>
+
+            <p>
+                Ante esta situación, se plantea desarrollar una aplicación
+                que facilite dos actividades: calcular los incrementos y la
+                distancia entre dos puntos del plano cartesiano, y determinar
+                el porcentaje de impuesto de un equipo tecnológico según las
+                condiciones del comprador y del producto.
+            </p>
+
+            <div class="highlight-card">
+
+                <span class="highlight-label">PREGUNTA DE INVESTIGACIÓN</span>
+
+                <h3>¿Cómo desarrollar una solución tecnológica eficiente?</h3>
+
+                <p>
+                    ¿Cómo desarrollar un programa en Java que permita automatizar
+                    cálculos geométricos-vectoriales y evaluar condiciones lógicas
+                    para determinar los impuestos correspondientes a equipos tecnológicos?
+                </p>
+
+            </div>
+
         </section>
+
+
+        <!-- 04. SOLUCIÓN PROPUESTA -->
+
+        <section id="solucion">
+
+            <span class="section-number">04 / SOLUCIÓN TECNOLÓGICA</span>
+
+            <h2>Solución propuesta</h2>
+
+            <p>
+                Crear SimuVector-TIC, una aplicación organizada mediante
+                un menú principal que permita acceder a los dos módulos
+                y obtener resultados de manera automática.
+            </p>
+
+            <div class="modulos">
+
+                <article class="module-card">
+
+                    <span class="module-number">MODULE_01</span>
+
+                    <div class="module-icon">⌖</div>
+
+                    <h3>Módulo geométrico-vectorial</h3>
+
+                    <p>
+                        Permite ingresar las coordenadas de dos puntos
+                        del plano cartesiano, calcular los incrementos
+                        en X y Y, y obtener la magnitud del vector.
+                    </p>
+
+                    <div class="module-tags">
+                        <span>Coordenadas</span>
+                        <span>Vectores</span>
+                        <span>Distancia</span>
+                    </div>
+
+                </article>
+
+
+                <article class="module-card">
+
+                    <span class="module-number">MODULE_02</span>
+
+                    <div class="module-icon">◈</div>
+
+                    <h3>Módulo financiero-lógico</h3>
+
+                    <p>
+                        Permite ingresar el costo de un equipo tecnológico,
+                        evaluar si el comprador es estudiante acreditado
+                        y comprobar si el equipo pertenece al catálogo
+                        educativo para determinar el impuesto correspondiente.
+                    </p>
+
+                    <div class="module-tags">
+                        <span>Java</span>
+                        <span>Lógica</span>
+                        <span>Impuestos</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 05. JUSTIFICACIÓN -->
+
+        <section id="justificacion">
+
+            <span class="section-number">05 / IMPORTANCIA</span>
+
+            <h2>Justificación</h2>
+
+            <p>
+                El desarrollo de SimuVector-TIC es importante porque permite
+                aplicar los conocimientos de diferentes asignaturas
+                en una misma solución tecnológica.
+            </p>
+
+            <p>
+                El módulo geométrico-vectorial facilita la obtención de
+                desplazamientos y distancias mediante fórmulas matemáticas,
+                mientras que el módulo financiero-lógico utiliza proposiciones
+                booleanas para evaluar condiciones y determinar porcentajes
+                de impuestos.
+            </p>
+
+            <p>
+                Además, la programación en Java fortalece habilidades como
+                el razonamiento lógico, la solución de problemas y el manejo
+                de estructuras de control.
+            </p>
+
+        </section>
+
+
+        <!-- 06. OBJETIVOS -->
+
+        <section id="objetivos">
+
+            <span class="section-number">06 / METAS DEL PROYECTO</span>
+
+            <h2>Objetivos</h2>
+
+            <div class="objective-card">
+
+                <h3>Objetivo general</h3>
+
+                <p>
+                    Desarrollar un programa en Java que integre cálculos
+                    geométricos-vectoriales y operaciones de lógica proposicional
+                    para automatizar procedimientos matemáticos y evaluar
+                    los impuestos aplicables a equipos tecnológicos.
+                </p>
+
+            </div>
+
+            <h3>Objetivos específicos</h3>
+
+            <ol class="objective-list">
+
+                <li>
+                    Identificar los problemas y requisitos de los dos módulos.
+                </li>
+
+                <li>
+                    Aplicar fórmulas matemáticas para calcular incrementos
+                    y magnitudes vectoriales.
+                </li>
+
+                <li>
+                    Utilizar proposiciones lógicas para evaluar las
+                    condiciones del sistema.
+                </li>
+
+                <li>
+                    Diseñar y programar la solución mediante el lenguaje Java.
+                </li>
+
+                <li>
+                    Comprobar el funcionamiento del programa y documentar
+                    sus resultados.
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- 07. ALCANCE Y LIMITACIONES -->
+
+        <section id="alcance">
+
+            <span class="section-number">07 / FUNCIONALIDADES</span>
+
+            <h2>Alcance y limitaciones</h2>
+
+            <div class="two-columns">
+
+                <article class="info-card">
+
+                    <h3>✓ Alcance</h3>
+
+                    <p>El programa permite:</p>
+
+                    <ul>
+                        <li>Ingresar las coordenadas de dos puntos.</li>
+                        <li>Calcular los incrementos en X y Y.</li>
+                        <li>Obtener la magnitud del vector.</li>
+                        <li>Ingresar el costo de un equipo tecnológico.</li>
+                        <li>Evaluar si el comprador es estudiante acreditado.</li>
+                        <li>Comprobar si el equipo pertenece al catálogo educativo.</li>
+                        <li>Determinar el porcentaje de impuesto correspondiente.</li>
+                        <li>Mostrar el monto del impuesto y el total a pagar.</li>
+                    </ul>
+
+                </article>
+
+
+                <article class="info-card">
+
+                    <h3>! Limitaciones</h3>
+
+                    <p>
+                        El sistema trabaja únicamente con las fórmulas
+                        y condiciones establecidas para el proyecto.
+                    </p>
+
+                    <ul>
+                        <li>Depende de los datos ingresados por el usuario.</li>
+                        <li>Utiliza reglas previamente programadas.</li>
+                        <li>No actualiza automáticamente disposiciones fiscales.</li>
+                        <li>No se conecta con sistemas externos.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 08. MARCO TEÓRICO -->
+
+        <section id="marco-teorico">
+
+            <span class="section-number">08 / FUNDAMENTOS</span>
+
+            <h2>Marco teórico</h2>
+
+            <p>
+                El proyecto integra conocimientos matemáticos, lógicos
+                y computacionales que permiten desarrollar los dos módulos
+                del sistema.
+            </p>
+
+            <div class="theory-grid">
+
+                <article class="theory-card">
+
+                    <span class="theory-symbol">∑</span>
+
+                    <h3>Cálculo Diferencial</h3>
+
+                    <p>
+                        Se utilizan conceptos del plano cartesiano,
+                        incrementos en los ejes coordenados y magnitud
+                        de un vector para determinar la distancia
+                        entre dos puntos.
+                    </p>
+
+                    <div class="formula">ΔX = x₂ − x₁</div>
+                    <div class="formula">ΔY = y₂ − y₁</div>
+                    <div class="formula">d = √((ΔX)² + (ΔY)²)</div>
+
+                </article>
+
+
+                <article class="theory-card">
+
+                    <span class="theory-symbol">∧</span>
+
+                    <h3>Matemáticas Discretas</h3>
+
+                    <p>
+                        Se aplican proposiciones lógicas y valores
+                        booleanos para representar las condiciones
+                        del sistema.
+                    </p>
+
+                    <ul>
+                        <li>p: el comprador es estudiante acreditado.</li>
+                        <li>q: el equipo pertenece al catálogo educativo.</li>
+                        <li>AND (&&): conjunción.</li>
+                        <li>OR (||): disyunción.</li>
+                        <li>NOT (!): negación.</li>
+                    </ul>
+
+                </article>
+
+
+                <article class="theory-card">
+
+                    <span class="theory-symbol">{ }</span>
+
+                    <h3>Fundamentos de Programación</h3>
+
+                    <p>
+                        Se utiliza Java para desarrollar el programa mediante
+                        variables, operadores aritméticos, valores booleanos,
+                        estructuras condicionales y ciclos de repetición.
+                    </p>
+
+                </article>
+
+
+                <article class="theory-card">
+
+                    <span class="theory-symbol">◇</span>
+
+                    <h3>Taller de Ética</h3>
+
+                    <p>
+                        Se consideran principios como la responsabilidad,
+                        honestidad y transparencia en el manejo de la información
+                        y en la presentación de resultados.
+                    </p>
+
+                </article>
+
+
+                <article class="theory-card">
+
+                    <span class="theory-symbol">⌕</span>
+
+                    <h3>Fundamentos de Investigación</h3>
+
+                    <p>
+                        Se aplican procedimientos de investigación documental,
+                        organización de información y consulta de fuentes
+                        para sustentar el desarrollo del proyecto.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 09. METODOLOGÍA -->
+
         <section id="metodologia">
-            <h2>Metodología (Enfoque de las 6D)</h2>
+
+            <span class="section-number">09 / PROCESO DE DESARROLLO</span>
+
+            <h2>Metodología: modelo de las seis D</h2>
+
             <p>
-                El desarrollo del proyecto se estructuró siguiendo las seis etapas de la metodología de 
-                resolución de problemas computacionales (<strong>Metodología de las 6D</strong>), integrando 
-                el control de versiones colaborativo en GitHub:
+                Para organizar el desarrollo de SimuVector-TIC utilizamos
+                el modelo de las seis D, que permite dividir el trabajo
+                en etapas y facilitar la solución del problema.
             </p>
-            <ul>
-                <li>
-                    <strong>1. Descripción del problema:</strong> Se identificó la necesidad de automatizar 
-                    dos procesos propensos a errores manuales: la evaluación de tasas de IVA (0%, 8% y 16%) 
-                    mediante criterios fiscales diferenciados y el cálculo de desplazamientos (&Delta;x, &Delta;y) 
-                    y distancias euclidianas entre dos puntos en el plano cartesiano bidimensional.
-                </li>
-                <li>
-                    <strong>2. Definición de la solución:</strong> Se establecieron los datos de entrada, 
-                    restricciones y salidas esperadas para cada módulo. En el Módulo Financiero se definieron 
-                    el precio base y las variables booleanas <em>p</em> (credencial vigente) y <em>q</em> 
-                    (producto educativo); en el Módulo Geométrico se especificaron las coordenadas reales 
-                    P<sub>1</sub>(x<sub>1</sub>, y<sub>1</sub>) y P<sub>2</sub>(x<sub>2</sub>, y<sub>2</sub>).
-                </li>
-                <li>
-                    <strong>3. Diseño de la solución:</strong> Se formularon los modelos matemáticos y lógicos 
-                    antes de programar: una tabla de verdad basada en conjunción (<code>&amp;&amp;</code>) y 
-                    disyunción exclusiva (<code>^</code>) para el cálculo fiscal, y las ecuaciones cartesianas 
-                    de incrementos y distancia euclidiana ($d = \sqrt{\Delta x^2 + \Delta y^2}$) para el módulo 
-                    geométrico, estructurando algoritmos modulares con validación de entradas.
-                </li>
-                <li>
-                    <strong>4. Desarrollo de la solución:</strong> Se codificaron ambos programas en lenguaje 
-                    Java (<code>problema1.java</code> y <code>Modulo2_geometrico.java</code>) utilizando la 
-                    clase <code>Scanner</code>, estructuras condicionales e iterativas y métodos auxiliares de 
-                    validación (<code>leerNumero</code> y <code>leerCondicion</code>) para impedir fallos por 
-                    tipos de datos incorrectos.
-                </li>
-                <li>
-                    <strong>5. Depuración y pruebas:</strong> Se diseñaron y ejecutaron 20 corridas de prueba 
-                    manuales (10 por problema) abarcando combinaciones lógicas completas, valores decimales, 
-                    coordenadas en distintos cuadrantes, magnitudes elevadas y entradas inválidas, verificando 
-                    una coincidencia del 100% entre el cálculo teórico y la consola.
-                </li>
-                <li>
-                    <strong>6. Documentación:</strong> Se documentó el código fuente, los casos de prueba en 
-                    tablas Markdown y esta página web informativa mediante un repositorio distribuido en GitHub, 
-                    gestionando ramas específicas y revisiones cruzadas por <em>Pull Requests</em>.
-                </li>
-            </ul>
+
+            <div class="etapas">
+
+                <article class="stage-card">
+                    <span class="stage-number">01</span>
+                    <h3>Definición</h3>
+                    <p>
+                        Identificamos las necesidades y establecemos el problema.
+                        Determinamos el propósito del proyecto y sus funciones principales.
+                    </p>
+                </article>
+
+                <article class="stage-card">
+                    <span class="stage-number">02</span>
+                    <h3>Descripción y análisis</h3>
+                    <p>
+                        Reconocemos las entradas, procesos y salidas del sistema,
+                        identificando los datos que necesitamos y los resultados esperados.
+                    </p>
+                </article>
+
+                <article class="stage-card">
+                    <span class="stage-number">03</span>
+                    <h3>Diseño</h3>
+                    <p>
+                        Establecemos la estructura, los módulos y los procedimientos
+                        que utilizaremos para realizar los cálculos y las operaciones lógicas.
+                    </p>
+                </article>
+
+                <article class="stage-card">
+                    <span class="stage-number">04</span>
+                    <h3>Desarrollo</h3>
+                    <p>
+                        Elaboramos el código fuente mediante Java, utilizando
+                        variables, operadores, condiciones y ciclos para construir
+                        las funciones del sistema.
+                    </p>
+                </article>
+
+                <article class="stage-card">
+                    <span class="stage-number">05</span>
+                    <h3>Depuración</h3>
+                    <p>
+                        Revisamos el código, identificamos posibles errores
+                        y realizamos las correcciones necesarias para mejorar
+                        el funcionamiento del programa.
+                    </p>
+                </article>
+
+                <article class="stage-card">
+                    <span class="stage-number">06</span>
+                    <h3>Documentación</h3>
+                    <p>
+                        Registramos el proceso de trabajo, describimos las
+                        herramientas utilizadas y presentamos el funcionamiento
+                        y los resultados de SimuVector-TIC.
+                    </p>
+                </article>
+
+            </div>
+
         </section>
-        
+
+
+        <!-- 10. INTEGRANTES -->
+
         <section id="integrantes">
-            <h2>Integrantes</h2>
-            <div class="table-wrapper">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Fotografía</th>
-                            <th>Nombre completo</th>
-                            <th>Matrícula</th>
-                            <th>Correo institucional</th>
-                            <th>Página personal (GitHub Pages)</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><img src="img/integrantes/ruby-batxindeje.jpeg" alt="Ruby Batxindeje"></td>
-                            <td>Batxindeje Viveros Ruby</td>
-                            <td>260110282</td>
-                            <td>260110282@itsoeh.edu.mx</td>
-                            <td><a href="https://260110282-hobi.github.io/mypage/" target="_blank">260110282-hobi.github.io/mypage</a></td>
-                        </tr>
-                        <tr>
-                            <td><img src="img/integrantes/felix-garcia.jpeg" alt="Félix García"></td>
-                            <td>García González Félix Jesús</td>
-                            <td>260110066</td>
-                            <td>260110066@itsoeh.edu.mx</td>
-                            <td><a href="https://260110066-creator.github.io/felix_Mi_pagina/" target="_blank">260110066-creator.github.io/felix_Mi_pagina</a></td>
-                        </tr>
-                        <tr>
-                            <td><img src="img/integrantes/alan-hernandez.jpeg" alt="Alan Hernández"></td>
-                            <td>Hernández López Alan Fidel</td>
-                            <td>260110006</td>
-                            <td>260110006@itsoeh.edu.mx</td>
-                            <td><a href="https://herl0p.github.io/" target="_blank">herl0p.github.io</a></td>
-                        </tr>
-                        <tr>
-                            <td><img src="img/integrantes/vanesa-soto.jpeg" alt="Vanesa Soto"></td>
-                            <td>Soto Martínez Vanesa</td>
-                            <td>260110435</td>
-                            <td>260110435@itsoeh.edu.mx</td>
-                            <td><a href="https://vanesa-soto.github.io/my-page/" target="_blank">vanesa-soto.github.io/my-page</a></td>
-                        </tr>
-                        <tr>
-                            <td><img src="img/integrantes/kimberly-rodriguez.jpeg" alt="Kimberly Rodríguez"></td>
-                            <td>Rodríguez Sánchez Kimberly</td>
-                            <td>260110548</td>
-                            <td>260110548@itsoeh.edu.mx</td>
-                            <td><a href="https://kimmy-star777.github.io/Mi-p-gina-web---Kimmy/" target="_blank">kimmy-star777.github.io/Mi-p-gina-web---Kimmy</a></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
 
-        <section id="desarrollo-pruebas">
-            <h2>Código Fuente en Java y Tablas de Corridas</h2>
+            <span class="section-number">10 / DESARROLLADOR DEL PROYECTO</span>
+
+            <h2>Integrante</h2>
+
             <p>
-                A continuación se presenta el código completo programado en Java para cada módulo junto con las 
-                20 corridas de prueba manuales ejecutadas para validar su funcionamiento.
+                Conoce al responsable del desarrollo del proyecto
+                integrador SimuVector-TIC.
             </p>
 
-            <h3>Problema 1: Módulo Financiero</h3>
-            <div class="code-window">
-                <div class="code-header">
-                    <div class="code-dots">
-                        <span class="dot-red"></span>
-                        <span class="dot-yellow"></span>
-                        <span class="dot-green"></span>
-                        <span class="code-filename">problema1.java</span>
+            <div class="integrantes">
+
+                <!-- INTEGRANTE ÚNICO -->
+
+                <article class="integrante">
+
+                    <span class="member-id">DEVELOPER_01</span>
+
+                    <img
+                        src="img/integrantes/mario-garcia.jpeg"
+                        alt="Mario García Ortiz"
+                        loading="lazy"
+                    >
+
+                    <h3>Mario García Ortiz</h3>
+
+                    <p><strong>Matrícula:</strong> 260110644</p>
+
+                    <p>
+                        <strong>Correo:</strong>
+                        <a href="mailto:260110644@itsoeh.edu.mx">
+                            260110644@itsoeh.edu.mx
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>GitHub:</strong>
+                        <a href="https://github.com/mario549L"
+                           target="_blank" rel="noopener noreferrer">
+                            Perfil de GitHub ↗
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Página personal:</strong>
+                        <a href="https://mario549l.github.io/Mario-github.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            Visitar página ↗
+                        </a>
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 11. CONCLUSIONES -->
+
+        <section id="conclusiones">
+
+            <span class="section-number">11 / RESULTADOS Y APRENDIZAJES</span>
+
+            <h2>Conclusiones</h2>
+
+            <p>
+                El proyecto SimuVector-TIC representa una oportunidad
+                para aplicar los conocimientos adquiridos durante el
+                primer semestre de Ingeniería en Tecnologías de la
+                Información y Comunicaciones.
+            </p>
+
+            <p>
+                Mediante su desarrollo se relacionan las matemáticas,
+                la lógica proposicional y la programación para construir
+                una herramienta que facilite diferentes procedimientos.
+            </p>
+
+            <p>
+                Asimismo, el modelo de las seis D permite organizar
+                las actividades de manera ordenada, desde la identificación
+                del problema hasta la documentación final.
+            </p>
+
+            <p>
+                En conclusión, este trabajo demuestra la importancia
+                de integrar distintas áreas del conocimiento para
+                desarrollar soluciones tecnológicas y fortalecer
+                las habilidades necesarias en la formación de futuros
+                ingenieros en TIC.
+            </p>
+
+            <div class="final-message">
+                <span>SIMUVECTOR-TIC</span>
+                <p>INNOVACIÓN · TECNOLOGÍA · CONOCIMIENTO</p>
+            </div>
+
+        </section>
+
+
+        <!-- 12. DOCUMENTACIÓN Y ENTREGABLES -->
+
+        <section id="documentacion">
+
+            <span class="section-number">12 / RECURSOS DEL PROYECTO</span>
+
+            <h2>Documentación y entregables</h2>
+
+            <p>
+                Consulta los archivos, programas y materiales
+                que forman parte del desarrollo de SimuVector-TIC.
+            </p>
+
+            <div class="documents-grid">
+
+                <!-- PROBLEMA 1 -->
+
+                <a href="https://github.com/mario549L/Proyecto-Integrador-1B/tree/main/problemas/problema-1"
+                   class="document-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="document-icon">01</span>
+
+                    <div>
+                        <h3>Problema 1</h3>
+                        <p>Documentación geométrico-vectorial</p>
                     </div>
-                    <button class="copy-btn" onclick="copiarCodigo('code-p1', this)">Copiar código</button>
-                </div>
-                <pre><code id="code-p1">import java.util.Scanner;
 
-public class problema1 {
+                    <span class="document-arrow">↗</span>
 
-    public static void main(String[] args) {
+                </a>
 
-        Scanner s = new Scanner(System.in);
 
-        System.out.println("=====================================================");
-        System.out.println("        MODULO FINANCIERO - ITSOEH");
-        System.out.println("=====================================================");
+                <!-- PROBLEMA 2 -->
 
-        double precioBase = leerNumero(s, "Monto del equipo (MXN): $");
+                <a href="https://github.com/mario549L/Proyecto-Integrador-1B/tree/main/problemas/problema-2"
+                   class="document-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-        if (precioBase &lt;= 0) {
-            System.out.println("Error: El monto debe ser mayor a cero.");
-            s.close();
-            return;
-        }
+                    <span class="document-icon">02</span>
 
-        System.out.println("\n--- VALIDACION DE CONDICIONES ---");
-
-        boolean p = leerCondicion(s,
-                "Cuenta con credencial de estudiante activa? (1 = Si / 0 = No): ");
-
-        boolean q = leerCondicion(s,
-                "El producto pertenece a la linea educativa? (1 = Si / 0 = No): ");
-
-        double porcentajeImpuesto;
-        String politicaFiscal;
-
-        if (p &amp;&amp; q) {
-            porcentajeImpuesto = 0.00;
-            politicaFiscal = "Tasa Cero (0%)";
-
-        } else if (p ^ q) {
-            porcentajeImpuesto = 0.08;
-            politicaFiscal = "Tarifa Preferencial (8%)";
-
-        } else {
-            porcentajeImpuesto = 0.16;
-            politicaFiscal = "Tarifa General (16%)";
-        }
-
-        double montoImpuesto = precioBase * porcentajeImpuesto;
-        double totalPagar = precioBase + montoImpuesto;
-
-        System.out.println("\n=====================================================");
-        System.out.println("             DESGLOSE DE FACTURACION");
-        System.out.println("=====================================================");
-
-        System.out.printf("Subtotal Base  : $%.2f%n", precioBase);
-        System.out.println("Estudiante (p) : " + (p ? "Acreditado" : "No acreditado"));
-        System.out.println("Catalogo (q)   : " + (q ? "Educativo" : "Comercial"));
-        System.out.println("Esquema Fiscal : " + politicaFiscal);
-        System.out.printf("Impuesto (IVA) : $%.2f%n", montoImpuesto);
-        System.out.printf("TOTAL A PAGAR  : $%.2f%n", totalPagar);
-
-        System.out.println("=====================================================");
-
-        s.close();
-    }
-
-    private static double leerNumero(Scanner scanner, String mensaje) {
-
-        double numero;
-
-        while (true) {
-
-            System.out.print(mensaje);
-
-            if (scanner.hasNextDouble()) {
-                numero = scanner.nextDouble();
-                return numero;
-            } else {
-                System.out.println("Error: Escriba un numero valido.");
-                scanner.next();
-            }
-        }
-    }
-
-    private static boolean leerCondicion(Scanner scanner, String mensaje) {
-
-        int valor;
-
-        while (true) {
-
-            System.out.print(mensaje);
-
-            if (scanner.hasNextInt()) {
-                valor = scanner.nextInt();
-
-                if (valor == 0 || valor == 1) {
-                    return valor == 1;
-                } else {
-                    System.out.println("Error: Solo puede escribir 1 o 0.");
-                }
-
-            } else {
-                System.out.println("Error: Escriba 1 o 0.");
-                scanner.next();
-            }
-        }
-    }
-}</code></pre>
-            </div>
-
-            <h4>Tabla de Corridas — Módulo Financiero</h4>
-            <div class="table-wrapper">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Caso</th>
-                            <th>Precio base</th>
-                            <th>Condición <em>p</em> (Estudiante)</th>
-                            <th>Condición <em>q</em> (Prod. Educativo)</th>
-                            <th>Porcentaje</th>
-                            <th>Impuesto</th>
-                            <th>Total esperado</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td><strong>1</strong></td><td>$10,000.00</td><td>1 (Sí)</td><td>1 (Sí)</td><td>0%</td><td>$0.00</td><td><strong>$10,000.00</strong></td></tr>
-                        <tr><td><strong>2</strong></td><td>$10,000.00</td><td>1 (Sí)</td><td>0 (No)</td><td>8%</td><td>$800.00</td><td><strong>$10,800.00</strong></td></tr>
-                        <tr><td><strong>3</strong></td><td>$10,000.00</td><td>0 (No)</td><td>1 (Sí)</td><td>8%</td><td>$800.00</td><td><strong>$10,800.00</strong></td></tr>
-                        <tr><td><strong>4</strong></td><td>$10,000.00</td><td>0 (No)</td><td>0 (No)</td><td>16%</td><td>$1,600.00</td><td><strong>$11,600.00</strong></td></tr>
-                        <tr><td><strong>5</strong></td><td>$5,000.00</td><td>1 (Sí)</td><td>1 (Sí)</td><td>0%</td><td>$0.00</td><td><strong>$5,000.00</strong></td></tr>
-                        <tr><td><strong>6</strong></td><td>$5,000.00</td><td>1 (Sí)</td><td>0 (No)</td><td>8%</td><td>$400.00</td><td><strong>$5,400.00</strong></td></tr>
-                        <tr><td><strong>7</strong></td><td>$8,500.00</td><td>0 (No)</td><td>1 (Sí)</td><td>8%</td><td>$680.00</td><td><strong>$9,180.00</strong></td></tr>
-                        <tr><td><strong>8</strong></td><td>$8,500.00</td><td>0 (No)</td><td>0 (No)</td><td>16%</td><td>$1,360.00</td><td><strong>$9,860.00</strong></td></tr>
-                        <tr><td><strong>9</strong></td><td>$12,500.00</td><td>1 (Sí)</td><td>0 (No)</td><td>8%</td><td>$1,000.00</td><td><strong>$13,500.00</strong></td></tr>
-                        <tr><td><strong>10</strong></td><td>$15,000.00</td><td>0 (No)</td><td>0 (No)</td><td>16%</td><td>$2,400.00</td><td><strong>$17,400.00</strong></td></tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <h3>Problema 2: Módulo Geométrico</h3>
-            <div class="code-window">
-                <div class="code-header">
-                    <div class="code-dots">
-                        <span class="dot-red"></span>
-                        <span class="dot-yellow"></span>
-                        <span class="dot-green"></span>
-                        <span class="code-filename">Modulo2_geometrico.java</span>
+                    <div>
+                        <h3>Problema 2</h3>
+                        <p>Documentación financiero-lógica</p>
                     </div>
-                    <button class="copy-btn" onclick="copiarCodigo('code-p2', this)">Copiar código</button>
-                </div>
-                <pre><code id="code-p2">package proyecto_integradorTICS1B;
-import java.util.Scanner;
 
-public class Modulo2_geometrico {
-    public static void main(String[] args) {
-        Scanner s = new Scanner(System.in);
+                    <span class="document-arrow">↗</span>
 
-        System.out.println("\n=====================================================");
-        System.out.println("        MODULO GEOMETRICO - ITSOEH                   ");
-        System.out.println("=====================================================");
+                </a>
 
-        // Lectura de coordenadas
-        double x1 = leerNumero(s, "&gt;&gt; Ingrese X1 (Punto 1): ");
-        double y1 = leerNumero(s, "&gt;&gt; Ingrese Y1 (Punto 1): ");
 
-        double x2 = leerNumero(s, "&gt;&gt; Ingrese X2 (Punto 2): ");
-        double y2 = leerNumero(s, "&gt;&gt; Ingrese Y2 (Punto 2): ");
+                <!-- REGISTRO DE TAREAS -->
 
-        // Calculo de incrementos
-        double deltaX = x2 - x1;
-        double deltaY = y2 - y1;
+                <a href="https://github.com/mario549L/Proyecto-Integrador-1B/blob/main/TAREAS.md"
+                   class="document-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-        // Calculo de distancia
-        double distancia = Math.sqrt(
-                Math.pow(deltaX, 2) + Math.pow(deltaY, 2));
+                    <span class="document-icon">03</span>
 
-        // Mostrar resultados
-        System.out.println("\n+---------------------------------------------------+");
-        System.out.println("|               RESULTADOS VECTORIALES              |");
-        System.out.println("+---------------------------------------------------+");
-        System.out.printf("  * Coordenada P1 : (%.2f, %.2f)\n", x1, y1);
-        System.out.printf("  * Coordenada P2 : (%.2f, %.2f)\n", x2, y2);
-        System.out.printf("  * Delta X (dx)  : %.2f\n", deltaX);
-        System.out.printf("  * Delta Y (dy)  : %.2f\n", deltaY);
-        System.out.printf("  * Distancia (d) : %.4f u\n", distancia);
-        System.out.println("+---------------------------------------------------+");
-        s.close();
-    }
+                    <div>
+                        <h3>Registro de tareas</h3>
+                        <p>Organización y actividades del proyecto</p>
+                    </div>
 
-    // Metodo para leer y validar numeros decimales
-    private static double leerNumero(Scanner scanner, String mensaje) {
+                    <span class="document-arrow">↗</span>
 
-        System.out.print(mensaje);
+                </a>
 
-        while (!scanner.hasNextDouble()) {
-            System.out.println("[!] Entrada no valida. Escriba un numero.");
-            scanner.next();
-            System.out.print(mensaje);
-        }
-        return scanner.nextDouble();
-    }
-}</code></pre>
+
+                <!-- REPOSITORIO GENERAL -->
+
+                <a href="https://github.com/mario549L/Proyecto-Integrador-1B/tree/main"
+                   class="document-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="document-icon">04</span>
+
+                    <div>
+                        <h3>Repositorio del proyecto</h3>
+                        <p>Consultar todos los archivos en GitHub</p>
+                    </div>
+
+                    <span class="document-arrow">↗</span>
+
+                </a>
+
+
+                <!-- PRESENTACIÓN PDF -->
+
+                <a href="docs/presentacion.pdf"
+                   class="document-card"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="document-icon">05</span>
+
+                    <div>
+                        <h3>Presentación final</h3>
+                        <p>Presentación del proyecto en PDF</p>
+                    </div>
+
+                    <span class="document-arrow">↗</span>
+
+                </a>
+
             </div>
 
-            <h4>Tabla de Corridas — Módulo Geométrico</h4>
-            <div class="table-wrapper">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Caso</th>
-                            <th>Punto 1 (x<sub>1</sub>, y<sub>1</sub>)</th>
-                            <th>Punto 2 (x<sub>2</sub>, y<sub>2</sub>)</th>
-                            <th>Proceso (&Delta;x, &Delta;y)</th>
-                            <th>Distancia (d)</th>
-                            <th>¿Coincide?</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td><strong>G1</strong></td><td>(2, 3)</td><td>(6, 6)</td><td>&Delta;x = 4.00, &Delta;y = 3.00</td><td><strong>5.0000 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G2</strong></td><td>(5, 2)</td><td>(1, 2)</td><td>&Delta;x = -4.00, &Delta;y = 0.00</td><td><strong>4.0000 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G3</strong></td><td>(4.5, 2.5)</td><td>(1.5, 4.9)</td><td>&Delta;x = -3.00, &Delta;y = 2.40</td><td><strong>3.8419 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G4</strong></td><td>(0, 0)</td><td>(3, 4)</td><td>&Delta;x = 3.00, &Delta;y = 4.00</td><td><strong>5.0000 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G5</strong></td><td>(1, 1)</td><td>(4, 5)</td><td>&Delta;x = 3.00, &Delta;y = 4.00</td><td><strong>5.0000 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G6</strong></td><td>(-0.15, 0.04)</td><td>(0.25, -0.08)</td><td>&Delta;x = 0.40, &Delta;y = -0.12</td><td><strong>0.4176 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G7</strong></td><td>(1000.5, -750.25)</td><td>(-120.4, 300.8)</td><td>&Delta;x = -1120.90, &Delta;y = 1051.05</td><td><strong>1536.5946 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G8</strong></td><td>(0.02, -0.5)</td><td>(125.7, 80.25)</td><td>&Delta;x = 125.68, &Delta;y = 80.75</td><td><strong>149.3855 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G9</strong></td><td>(-250, 14.8)</td><td>(35.6, -92.3)</td><td>&Delta;x = 285.60, &Delta;y = -107.10</td><td><strong>305.0209 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                        <tr><td><strong>G10</strong></td><td>(1.2, -3.4)</td><td>(1.205, -3.399)</td><td>&Delta;x = 0.01, &Delta;y = 0.00</td><td><strong>0.0051 u</strong></td><td><span class="badge-ok">Sí</span></td></tr>
-                    </tbody>
-                </table>
-            </div>
         </section>
 
-        <section id="resultados">
-            <h2>Análisis de Resultados</h2>
-            <p>
-                Tras ejecutar las 20 corridas de prueba manuales (10 correspondientes al módulo lógico-financiero y 10 al 
-                módulo geométrico), se obtuvo un <strong>100% de coincidencia</strong> entre los cálculos 
-                realizados previamente a mano y los valores desplegados por ambos programas en consola.
-            </p>
-            <ul>
-                <li>
-                    <strong>Problema 1 (Evaluación Lógica-Fiscal):</strong> Las 10 corridas verificaron el 
-                    cumplimiento estricto de las cuatro combinaciones de la tabla de verdad: exención del 0% cuando 
-                    <em>p</em> y <em>q</em> son verdaderas, tarifa preferencial del 8% mediante disyunción exclusiva 
-                    (<em>p</em> &oplus; <em>q</em>) y tarifa general del 16% cuando ambas son falsas.
-                </li>
-                <li>
-                    <strong>Problema 2 (Cálculo Vectorial):</strong> Las pruebas confirmaron exactitud a 2 decimales 
-                    en los incrementos (&Delta;x, &Delta;y) y a 4 decimales en la distancia euclidiana, respondiendo 
-                    correctamente ante coordenadas en distintos cuadrantes, magnitudes grandes (hasta 1536.5946 u) 
-                    y diferencias mínimas de milésimas (0.0051 u).
-                </li>
-                <li>
-                    <strong>Dificultades y Limitaciones:</strong> Durante la integración inicial se detectaron 
-                    incompatibilidades de compilación por declaraciones de paquete innecesarias y la necesidad de 
-                    separar ambos módulos en clases independientes. Como limitación actual, ambos programas operan 
-                    exclusivamente por línea de comandos para un solo cálculo por ejecución y trabajan en 2 dimensiones 
-                    (R&sup2;) en el caso vectorial.
-                </li>
-            </ul>
-        </section>
-
-        <section id="conclusion">
-            <h2>Conclusión</h2>
-            <p>
-                Se cumplió satisfactoriamente el objetivo del proyecto al desarrollar dos aplicaciones en Java 
-                robustas, documentadas y verificadas mediante pruebas sistemáticas. La implementación de métodos 
-                de validación evitó interrupciones por entradas erróneas, mientras que el uso de ramas y 
-                <em>Pull Requests</em> en GitHub permitió integrar ordenadamente el código, las pruebas y la 
-                documentación web de todos los integrantes del equipo.
-            </p>
-        </section>
     </main>
 
+
+    <!-- PIE DE PÁGINA -->
+
     <footer>
-        <p>Instituto Tecnológico Superior del Occidente del Estado de Hidalgo (ITSOEH) &bull; Proyecto Integrador TIC 1ºB (2026)</p>
+
+        <div class="footer-logo">
+            SimuVector<span>-TIC</span>
+        </div>
+
+        <p>Proyecto integrador de primer semestre</p>
+
+        <p>
+            Ingeniería en Tecnologías de la Información y Comunicaciones
+        </p>
+
+        <p>
+            Instituto Tecnológico Superior del Occidente del Estado de Hidalgo
+            · Grupo 1B
+        </p>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026 SimuVector-TIC · Todos los derechos reservados.
+        </p>
+
+        <a href="#inicio" class="back-top">
+            VOLVER AL INICIO ↑
+        </a>
+
     </footer>
 
-    <script>
-        function copiarCodigo(idElemento, boton) {
-            const texto = document.getElementById(idElemento).innerText;
-            navigator.clipboard.writeText(texto).then(() => {
-                const original = boton.innerText;
-                boton.innerText = "¡Copiado!";
-                setTimeout(() => boton.innerText = original, 1800);
-            });
-        }
-    </script>
 </body>
 </html>

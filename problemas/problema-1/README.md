@@ -1,98 +1,72 @@
- ## 1. Descripción del problema
+# Problema 1: Módulo Geométrico-Vectorial
 
-El programa consiste en un módulo financiero desarrollado en Java que fue diseñado para calcular el impuesto y el total a pagar por la adquisición de un equipo.
+## Enunciado y propósito
 
-El porcentaje de impuesto depende de dos condiciones:
+Desarrollar un módulo que permita automatizar los cálculos geométricos y vectoriales entre dos puntos del plano cartesiano, identificando los incrementos en los ejes X y Y, así como la magnitud o distancia del vector formado entre ambos puntos.
 
-- p: La persona cuenta con una credencial de estudiante activa.
-- q: El producto pertenece a la línea educativa.
+El propósito es facilitar los cálculos matemáticos mediante un programa en Java, evitando errores al trabajar con coordenadas positivas, negativas y decimales.
 
-De acuerdo con estas condiciones, se determina el porcentaje de impuesto correspondiente.
+## Entradas y salidas
 
-## 2. Entradas
+- **Entradas:**
+  - `x1`: Coordenada X del primer punto (número real).
+  - `y1`: Coordenada Y del primer punto (número real).
+  - `x2`: Coordenada X del segundo punto (número real).
+  - `y2`: Coordenada Y del segundo punto (número real).
 
-El programa solicita los siguientes datos:
+- **Salidas:**
+  - Coordenadas registradas de los puntos P1 y P2.
+  - Incremento en el eje X (`deltaX`).
+  - Incremento en el eje Y (`deltaY`).
+  - Magnitud del vector en unidades.
 
-- Monto base del equipo en pesos mexicanos.
-- Credencial de estudiante activa (1 = Sí, 0 = No).
-- Producto perteneciente a la línea educativa (1 = Sí, 0 = No).
+## Procedimiento de solución
 
-## 3. Salidas
+1. Solicitar al usuario las coordenadas X y Y del primer punto (P1).
+2. Solicitar las coordenadas X y Y del segundo punto (P2).
+3. Calcular el incremento en X mediante la fórmula: `deltaX = x2 - x1`.
+4. Calcular el incremento en Y mediante la fórmula: `deltaY = y2 - y1`.
+5. Calcular la magnitud del vector utilizando la fórmula:
 
-El programa muestra:
+   `magnitud = Math.sqrt(Math.pow(deltaX, 2) + Math.pow(deltaY, 2))`
 
-- Subtotal o precio base.
-- Estado de acreditación del estudiante.
-- Tipo de catálogo del producto.
-- Esquema fiscal aplicado.
-- Monto del impuesto.
-- Total a pagar.
+6. Mostrar los resultados obtenidos: incrementos en X y Y, y magnitud del vector.
 
-## 4. Procedimiento
+## Instrucciones de compilación y ejecución
 
-1. Se solicita al usuario el monto base del equipo.
-2. Se verifica que el monto sea mayor a cero.
-3. Se solicita si la persona cuenta con credencial de estudiante activa.
-4. Se pregunta si el producto pertenece a la línea educativa.
-5. Se evalúan las condiciones mediante operadores lógicos.
-6. Se determina el porcentaje de impuesto:
-   - Si p y q son verdaderas, se aplica 0%.
-   - Si solamente una condición es verdadera, se aplica 8%.
-   - Si ambas condiciones son falsas, se aplica 16%.
-7. Se calcula el monto del impuesto.
-8. Se suma el impuesto al precio base para obtener el total.
-9. Finalmente, se muestran los resultados de la operación.
+Desde la raíz del repositorio, abrir la terminal y ejecutar los siguientes comandos:
 
-## 5. Fórmulas utilizadas
+```bash
+javac problemas/problema-1/src/Problema1.java
+java -cp problemas/problema-1/src Problema1
+```
 
-**Cálculo del impuesto:**
+## Ejemplo explicado
 
-Monto del impuesto = Precio base × Porcentaje de impuesto
+Si se ingresan las siguientes coordenadas:
 
-**Cálculo del total:**
+- **P1:** (2, 3)
+- **P2:** (8, 11)
 
-Total a pagar = Precio base + Monto del impuesto
+El programa realiza los siguientes cálculos:
 
-## 6. Operadores utilizados
+- Incremento en X: `8 - 2 = 6`
+- Incremento en Y: `11 - 3 = 8`
+- Magnitud: `√(6² + 8²) = 10`
 
-- `&&` (AND): Comprueba que ambas condiciones sean verdaderas.
-- `^` (XOR): Comprueba que solamente una condición sea verdadera.
-=======
-- `^` (OR): Comprueba que solamente una condición sea verdadera.
-- `!`: Se utiliza para negar condiciones.
-- `==`: Compara valores.
+**Resultados esperados:**
 
-## 7. Ejemplo de ejecución
+```text
+--- RESULTADOS ---
+Incremento en X: 6.0
+Incremento en Y: 8.0
+Magnitud del vector: 10.0
+```
 
-**Datos de entrada:**
+## Pruebas manuales
 
-- Monto del equipo: $10,000
-- Credencial de estudiante: 1 (Sí)
-- Producto educativo: 0 (No)
+Los casos de prueba permiten verificar el funcionamiento del módulo utilizando diferentes coordenadas, incluyendo valores positivos, negativos y decimales.
 
-**Operación manual:**
+Consulta los diez casos de prueba documentados en:
 
-Impuesto = 10,000 × 0.08
-
-Impuesto = $800
-
-Total = 10,000 + 800
-
-Total = $10,800
-
-**Resultado esperado:**
-
-- Subtotal base: $10,000.00
-- Estudiante: Acreditado
-- Catálogo: Comercial
-- Esquema fiscal: Tarifa Preferencial Educativa (8%)
-- Impuesto: $800.00
-- Total a pagar: $10,800.00
-
-## 8. Validaciones
-
-El programa incluye validaciones para:
-
-- Evitar que se introduzcan datos que no sean numéricos.
-- Evitar que el monto base sea menor o igual a cero.
-- Permitir únicamente los valores 1 y 0 para las condiciones.
+Consultar [casos-prueba.md](pruebas/casos-prueba.md).

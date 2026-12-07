@@ -1,26 +1,48 @@
-# Organización del proyecto integrador
-## Integrantes:
-- Batxindeje Viveros Ruby
-- Soto Martínez Vanesa
-- García Gonzalez Félix Jesús
-- Hernández López Alan Fidel
-- Rodríguez Sánchez Kimberly
-## Asignación de tareas 
-|ID|Actividad|Responsable|Usuario de github|Revisor usuario|Estado|Enlace al PR|
+# Registro de tareas — SimuVector-TIC
+
+Proyecto desarrollado de forma individual. Cada rama documenta el avance modular del repositorio y los enlaces permiten acceder a la comparación en GitHub.
+
+## Registro de tareas
+
+| ID | Rama | Responsable | Usuario GitHub | Revisor | Estado | Enlace al PR |
 |---|---|---|---|---|---|---|
-|T01| Organización y asignaciones|Ruby|@260110282-hobi|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/4|
-|T02| Estructura inicial del proyecto|Ruby|@260110282-hobi|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/1|
-|T03| Planteamiento del proyecto|Alan|@herl0p|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/9|
-|T04| Metodología|Alan|@herl0p|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/13|
-|T05| Tabla de integrantes|Kimberly|@kimmy-star777|@260110066-creator|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/15
-|T06| Programa Java 1|Felix|@260110066-creator|@Vanesa-Soto|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/6
-|T07| Documentación del problema 1|Felix|@260110066-creator|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/5
-|T08| Pruebas del problema 1|Felix|@260110066-creator|@kimmy-star777|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/8
-|T09| Programa Java 2|Vanesa|Vanesa-Soto|@260110066-creator|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/11|
-|T10| Documentación del problema 2|Felix|@260110066-creator|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/10
-|T11| Pruebas del problema 2|Vanesa|@Vanesa-Soto|@260110282-hobi|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/11|
-|T12| Resultados y conclusión|Alan|@herl0p|@Vanesa-Soto|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/19|
-|T13| Estilos de la página web|Ruby|@260110282-hobi|260110066-creator|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/25|
-|T14| Presentación|Kimberly|@kimmy-star777|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/23
-|T15| Portada del repositorio|Kimberly|@kimmy-star777|@herl0p|Integrada|https://github.com/260110282-hobi/Proyecto-1b/pull/27
-|T16| Revisión final|Ruby|@260110282-hobi|@Vanesa-Soto|Integrada|N/A
+| T01 | organizacion/asignaciones | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...organizacion/asignaciones) |
+| T02 | estructura/base | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...estructura/base) |
+| T03 | web/planteamiento | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...web/planteamiento) |
+| T04 | web/metodologia | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...web/metodologia) |
+| T05 | web/integrantes | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...web/integrantes) |
+| T06 | java/problema-1 | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...java/problema-1) |
+| T07 | docs/problema-1 | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...docs/problema-1) |
+| T08 | pruebas/problema-1 | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...pruebas/problema-1) |
+| T09 | java/problema-2 | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...java/problema-2) |
+| T10 | docs/problema-2 | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...docs/problema-2) |
+| T11 | pruebas/problema-2 | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...pruebas/problema-2) |
+| T12 | web/resultados | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...web/resultados) |
+| T13 | web/estilos | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...web/estilos) |
+| T14 | docs/presentacion | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...docs/presentacion) |
+| T15 | docs/portada-repo | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...docs/portada-repo) |
+| T16 | revision/final | Mario García | mario549L | Mario García | Integrada | [Ver rama](https://github.com/mario549L/Proyecto-Integrador-1B/compare/main...revision/final) |
+
+## Datos de publicación
+
+- **URL de la página del proyecto:** [Pagina](https://mario549l.github.io/Proyecto-Integrador-1B/).
+- **Responsable de publicación:** Mario García Ortiz.
+
+## Acuerdos de trabajo
+
+1. Integrar primero T01 y después T02.
+2. Crear cada rama desde la versión actualizada de `main`.
+3. Realizar los cambios correspondientes a cada tarea.
+4. Subir la rama al repositorio remoto.
+5. Abrir un Pull Request con destino a `main`.
+6. Revisar y validar el funcionamiento del código antes de integrar.
+7. Corregir las observaciones detectadas durante la validación.
+8. Marcar una tarea como integrada únicamente después de verificar su integración en `main`.
+9. Mantener actualizada la rama `main` antes de comenzar una nueva tarea.
+10. Verificar que los archivos y cambios funcionen correctamente antes de la entrega final.
+
+## Distribución del equipo
+
+| Integrante | Usuario GitHub | Número de tareas asignadas |
+|---|---|---:|
+| Mario García Ortiz | mario549L | 16 |

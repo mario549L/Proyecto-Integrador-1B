@@ -1,51 +1,56 @@
-package proyecto_integradorTICS1B;
+
 import java.util.Scanner;
-public class Modulo2_geometrico {
+
+public class problema2 {
+
+    static Scanner leer = new Scanner(System.in);
+
     public static void main(String[] args) {
-        Scanner s = new Scanner(System.in);
 
-        System.out.println("\n=====================================================");
-        System.out.println("        MODULO GEOMETRICO - ITSOEH                   ");
-        System.out.println("=====================================================");
+        System.out.println("====================================");
+        System.out.println("       SIMUVECTOR-TIC");
+        System.out.println("     MODULO FINANCIERO-LOGICO");
+        System.out.println("====================================");
 
-        // Lectura de coordenadas
-        double x1 = leerNumero(s, ">> Ingrese X1 (Punto 1): ");
-        double y1 = leerNumero(s, ">> Ingrese Y1 (Punto 1): ");
-
-        double x2 = leerNumero(s, ">> Ingrese X2 (Punto 2): ");
-        double y2 = leerNumero(s, ">> Ingrese Y2 (Punto 2): ");
-
-        // Calculo de incrementos
-        double deltaX = x2 - x1;
-        double deltaY = y2 - y1;
-
-        // Calculo de distancia
-        double distancia = Math.sqrt(
-                Math.pow(deltaX, 2) + Math.pow(deltaY, 2));
-
-        // Mostrar resultados
-        System.out.println("\n+---------------------------------------------------+");
-        System.out.println("|               RESULTADOS VECTORIALES              |");
-        System.out.println("+---------------------------------------------------+");
-        System.out.printf("  * Coordenada P1 : (%.2f, %.2f)\n", x1, y1);
-        System.out.printf("  * Coordenada P2 : (%.2f, %.2f)\n", x2, y2);
-        System.out.printf("  * Delta X (dx)  : %.2f\n", deltaX);
-        System.out.printf("  * Delta Y (dy)  : %.2f\n", deltaY);
-        System.out.printf("  * Distancia (d) : %.4f u\n", distancia);
-        System.out.println("+---------------------------------------------------+");
-        s.close();
+        moduloFinanciero();
     }
 
-    // Metodo para leer y validar numeros decimales
-    private static double leerNumero(Scanner scanner, String mensaje) {
+    public static void moduloFinanciero() {
 
-        System.out.print(mensaje);
+        double costo;
+        boolean p, q;
+        double porcentaje;
+        double impuesto;
+        double total;
 
-        while (!scanner.hasNextDouble()) {
-            System.out.println("[!] Entrada no valida. Escriba un numero.");
-            scanner.next();
-            System.out.print(mensaje);
+        System.out.print("Ingresa el costo del equipo tecnologico: $");
+        costo = leer.nextDouble();
+
+        System.out.print("¿El comprador es estudiante acreditado? (true/false): ");
+        p = leer.nextBoolean();
+
+        System.out.print("¿El equipo pertenece al catalogo educativo? (true/false): ");
+        q = leer.nextBoolean();
+
+        // Evaluacion de las condiciones logicas
+        if (p && q) {
+            porcentaje = 0.00;
+        } else if (p || q) {
+            porcentaje = 0.08;
+        } else {
+            porcentaje = 0.16;
         }
-        return scanner.nextDouble();
+
+        // Calculo del impuesto y total
+        impuesto = costo * porcentaje;
+        total = costo + impuesto;
+
+        // Mostrar resultados
+        System.out.println("\n========== RESULTADOS ==========");
+        System.out.printf("Costo del equipo: $%.2f%n", costo);
+        System.out.printf("Porcentaje de impuesto: %.0f%%%n", porcentaje * 100);
+        System.out.printf("Monto del impuesto: $%.2f%n", impuesto);
+        System.out.printf("Total a pagar: $%.2f%n", total);
+        System.out.println("================================");
     }
 }

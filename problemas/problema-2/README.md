@@ -1,115 +1,105 @@
-## MÓDULO GEOMÉTRICO - VECTORIAL
+# Problema 2: Módulo Financiero-Lógico
 
-## . Descripción del problema
+## Enunciado y propósito
 
-El programa realiza el cálculo de los incrementos en los ejes X y Y, así como la distancia entre dos puntos en un plano cartesiano.
+Desarrollar un módulo que permita calcular el impuesto tecnológico aplicado a la adquisición de equipos tecnológicos, mediante la evaluación de condiciones lógicas. El programa determina el porcentaje de impuesto correspondiente de acuerdo con las características del comprador y del equipo adquirido.
 
-Para realizar estos cálculos, el usuario debe ingresar las coordenadas de dos puntos: P1 (X1, Y1) y P2 (X2, Y2).
+El propósito es automatizar el cálculo financiero y aplicar operadores lógicos para establecer el porcentaje de impuesto, evitando errores en operaciones manuales.
 
-El programa utiliza operaciones matemáticas y el teorema de Pitágoras para obtener la magnitud o distancia del vector que conecta ambos puntos.
+## Entradas y salidas
 
-## . Entradas
+- **Entradas:**
+  - Costo del equipo tecnológico.
+  - Condición `p`: indica si el comprador es estudiante acreditado (`true` o `false`).
+  - Condición `q`: indica si el equipo pertenece al catálogo educativo (`true` o `false`).
 
-El programa solicita los siguientes datos:
+- **Salidas:**
+  - Costo original del equipo.
+  - Porcentaje de impuesto aplicado.
+  - Monto del impuesto.
+  - Total a pagar.
 
-X1: Coordenada horizontal del primer punto.
+## Reglas de operación
 
-Y1: Coordenada vertical del primer punto.
+El programa utiliza operadores lógicos para determinar el porcentaje de impuesto:
 
-X2: Coordenada horizontal del segundo punto.
+| Condición lógica | Porcentaje de impuesto | Descripción |
+| ---------------- | ---------------------- | ----------- |
+| `p && q` | 0% | Ambas condiciones son verdaderas. |
+| `p || q` | 8% | Solamente una de las dos condiciones es verdadera. |
+| `!p && !q` | 16% | Ambas condiciones son falsas. |
 
-Y2: Coordenada vertical del segundo punto.
+## Fórmulas utilizadas
 
-Los datos se ingresan como números decimales.
+Para calcular el monto del impuesto se utiliza la siguiente fórmula:
 
-## . Salidas
+**Impuesto = Costo × Porcentaje de impuesto**
 
-Al finalizar los cálculos, el programa muestra:
+Para obtener el total de la compra:
 
-Coordenadas del punto P1.
+**Total = Costo + Impuesto**
 
-Coordenadas del punto P2.
+Los porcentajes se representan en forma decimal dentro del programa:
 
-Incremento en el eje X (Delta X).
+- 0% = 0.00
+- 8% = 0.08
+- 16% = 0.16
 
-Incremento en el eje Y (Delta Y).
+## Procedimiento del programa
 
-Distancia entre los dos puntos.
+1. Solicitar al usuario el costo del equipo tecnológico.
+2. Solicitar si el comprador es estudiante acreditado.
+3. Solicitar si el equipo pertenece al catálogo educativo.
+4. Evaluar las condiciones mediante los operadores lógicos `&&` y `||`.
+5. Determinar el porcentaje de impuesto correspondiente.
+6. Calcular el monto del impuesto.
+7. Calcular el total a pagar.
+8. Mostrar los resultados en pantalla con dos cifras decimales.
 
-Los incrementos se muestran con dos decimales y la distancia con cuatro decimales.
+## Operadores lógicos utilizados
 
-## . Procedimiento
+- **AND (`&&`):** permite comprobar que ambas condiciones sean verdaderas.
+- **OR (`||`):** permite comprobar si al menos una condición es verdadera.
+- **NOT (`!`):** permite invertir el valor lógico de una condición.
 
-El programa realiza los siguientes pasos:
+## Ejemplo de ejecución
 
-Se crea un objeto Scanner para recibir los datos ingresados por el usuario.
+**Entradas:**
 
-Se llama al método ejecutarModuloGeometrico() para iniciar el módulo.
+```text
+Ingresa el costo del equipo tecnologico: $1000
+¿El comprador es estudiante acreditado? (true/false): true
+¿El equipo pertenece al catalogo educativo? (true/false): false
+```
 
-Se solicitan las coordenadas X1, Y1, X2 y Y2.
+**Salida esperada:**
 
-Se calculan los incrementos de los ejes mediante las siguientes fórmulas:
+```text
+========== RESULTADOS ==========
+Costo del equipo: $1000.00
+Porcentaje de impuesto: 8%
+Monto del impuesto: $80.00
+Total a pagar: $1080.00
+================================
+```
 
-Incremento en X:
+## Casos de prueba
 
-ΔX = X2 - X1
+Se realizarán pruebas manuales para verificar el funcionamiento del módulo, considerando las cuatro combinaciones posibles de las condiciones booleanas, diferentes costos, cantidades decimales y valores elevados.
 
-Incremento en Y:
+Los casos de prueba se encuentran documentados en:
 
-ΔY = Y2 - Y1
+[casos-prueba.md](pruebas/casos-prueba.md).
 
-Se calcula la distancia entre los dos puntos aplicando el teorema de Pitágoras:
 
-d = √((ΔX)² + (ΔY)²)
+## Limitaciones
 
-Se muestran en pantalla las coordenadas ingresadas, los incrementos y la distancia obtenida.
+- El programa requiere que el costo se introduzca como un valor numérico.
+- Las condiciones lógicas deben introducirse utilizando `true` o `false`.
+- El programa contempla las reglas de impuesto establecidas para este proyecto.
+- Los resultados monetarios se presentan con dos cifras decimales.
+- La validación de costos negativos y entradas incorrectas puede incorporarse como mejora en futuras versiones.
 
-Se cierra el objeto Scanner al finalizar la ejecución.
+## Conclusión
 
-## . Validación de datos
-
-El programa utiliza el método leerNumero() para comprobar que el usuario ingrese valores numéricos.
-
-Si se introduce un dato que no es válido, el programa muestra un mensaje de error y vuelve a solicitar el número hasta recibir una entrada correcta.
-
-## . Ejemplo de ejecución
-
-Datos de entrada:
-
-X1 = 2
-
-Y1 = 3
-
-X2 = 5
-
-Y2 = 7
-
-Cálculos manuales:
-
-ΔX = 5 - 2 = 3
-
-ΔY = 7 - 3 = 4
-
-Distancia:
-
-d = √(3² + 4²)
-
-d = √(9 + 16)
-
-d = √25 = 5
-
-Resultados obtenidos:
-
-Coordenada P1: (2.00, 3.00)
-
-Coordenada P2: (5.00, 7.00)
-
-Delta X: 3.00
-
-Delta Y: 4.00
-
-Distancia: 5.0000 u
-
-## . Conclusión
-
-Este programa permite calcular de manera sencilla los incrementos y la distancia entre dos puntos en el plano cartesiano. Durante su desarrollo se utilizan variables, métodos, operaciones matemáticas y validación de datos para obtener resultados correctos y facilitar la interacción con el usuario.
+El módulo Financiero-Lógico permite integrar conceptos de programación, matemáticas y lógica proposicional mediante un ejercicio práctico. A través de operadores lógicos y operaciones aritméticas, el programa determina el porcentaje de impuesto, calcula el monto correspondiente y obtiene el total de una adquisición tecnológica.

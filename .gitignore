@@ -1,6 +1,18 @@
- *.class
- *.tmp
- *.long
- .DS_Store
- Thumbs.db
- .vscode/
+# Java
+*.class
+hs_err_pid*.log
+
+# IDE y editor
+.vscode/
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales y respaldos
+*.tmp
+*.bak
+*~

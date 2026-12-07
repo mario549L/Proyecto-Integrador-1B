@@ -1,20 +1,35 @@
-# Casos de Prueba Manuales — Problema 2 (Módulo Geométrico)
+# Casos de prueba manuales — Problema 2 (Módulo Financiero-Lógico)
 
-Se realizaron diez corridas de prueba manuales para verificar la exactitud del cálculo de incrementos cartesianos ($\Delta x = x_2 - x_1$, $\Delta y = y_2 - y_1$) y la distancia euclidiana ($d = \sqrt{\Delta x^2 + \Delta y^2}$) entre dos puntos $P_1(x_1, y_1)$ y $P_2(x_2, y_2)$ en el plano bidimensional.
+**Criterio de comparación decimal:** El programa presenta los resultados monetarios con dos cifras decimales mediante `%.2f`. Se compara el cálculo manual del impuesto y del total a pagar, redondeado a dos cifras decimales, contra la salida de consola, aceptando coincidencia exacta a dos cifras (`0.00` de diferencia).
 
-| Caso | Punto 1 ($x_1, y_1$) | Punto 2 ($x_2, y_2$) | Proceso ($\Delta x, \Delta y$) | Resultado ($d$) | ¿Coincide? |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **G1** | $x_1 = 2$<br>$y_1 = 3$ | $x_2 = 6$<br>$y_2 = 6$ | $\Delta x = 4.00$<br>$\Delta y = 3.00$ | **5.0000 u** | Sí |
-| **G2** | $x_1 = 5$<br>$y_1 = 2$ | $x_2 = 1$<br>$y_2 = 2$ | $\Delta x = -4.00$<br>$\Delta y = 0.00$ | **4.0000 u** | Sí |
-| **G3** | $x_1 = 4.5$<br>$y_1 = 2.5$ | $x_2 = 1.5$<br>$y_2 = 4.9$ | $\Delta x = -3.00$<br>$\Delta y = 2.40$ | **3.8419 u** | Sí |
-| **G4** | $x_1 = 0$<br>$y_1 = 0$ | $x_2 = 3$<br>$y_2 = 4$ | $\Delta x = 3.00$<br>$\Delta y = 4.00$ | **5.0000 u** | Sí |
-| **G5** | $x_1 = 1$<br>$y_1 = 1$ | $x_2 = 4$<br>$y_2 = 5$ | $\Delta x = 3.00$<br>$\Delta y = 4.00$ | **5.0000 u** | Sí |
-| **G6** | $x_1 = -0.15$<br>$y_1 = 0.04$ | $x_2 = 0.25$<br>$y_2 = -0.08$ | $\Delta x = 0.40$<br>$\Delta y = -0.12$ | **0.4176 u** | Sí |
-| **G7** | $x_1 = 1000.5$<br>$y_1 = -750.25$ | $x_2 = -120.4$<br>$y_2 = 300.8$ | $\Delta x = -1120.90$<br>$\Delta y = 1051.05$ | **1536.5946 u** | Sí |
-| **G8** | $x_1 = 0.02$<br>$y_1 = -0.5$ | $x_2 = 125.7$<br>$y_2 = 80.25$ | $\Delta x = 125.68$<br>$\Delta y = 80.75$ | **149.3855 u** | Sí |
-| **G9** | $x_1 = -250$<br>$y_1 = 14.8$ | $x_2 = 35.6$<br>$y_2 = -92.3$ | $\Delta x = 285.60$<br>$\Delta y = -107.10$ | **305.0209 u** | Sí |
-| **G10** | $x_1 = 1.2$<br>$y_1 = -3.4$ | $x_2 = 1.205$<br>$y_2 = -3.399$ | $\Delta x = 0.01$<br>$\Delta y = 0.00$ | **0.0051 u** | Sí |
+**Reglas de evaluación lógica:**
 
-## Conclusión de las pruebas
+- `p && q`: Si el comprador es estudiante acreditado y el equipo pertenece al catálogo educativo, se aplica un impuesto del 0%.
+- `p || q`: Si solamente una de las dos condiciones es verdadera, se aplica un impuesto del 8%.
+- `!p && !q`: Si ambas condiciones son falsas, se aplica un impuesto del 16%.
 
-Las diez corridas ejecutadas con coordenadas enteras, decimales, valores negativos, magnitudes grandes (G7) y diferencias mínimas en milésimas (G10) confirmaron un **100% de coincidencia** entre el cálculo manual y la salida desplegada por el programa[cite: 12].
+| **Caso** | **Entradas (Costo, p, q)** | **Cálculo manual** | **Esperado** | **Obtenido** | **Coincide** |
+| -------- | -------------------------- | ----------------- | ------------ | ------------ | ------------ |
+| 1 | `$1000.00`, `true`, `true` | `p && q = true`; impuesto = `0%`; monto = `1000 × 0.00 = 0`; total = `1000 + 0 = 1000` | `Impuesto=0%`, `Monto=$0.00`, `Total=$1000.00` | `Impuesto=0%`, `Monto=$0.00`, `Total=$1000.00` | Sí |
+| 2 | `$1000.00`, `true`, `false` | `p || q = true`; impuesto = `8%`; monto = `1000 × 0.08 = 80`; total = `1000 + 80 = 1080` | `Impuesto=8%`, `Monto=$80.00`, `Total=$1080.00` | `Impuesto=8%`, `Monto=$80.00`, `Total=$1080.00` | Sí |
+| 3 | `$1000.00`, `false`, `true` | `p || q = true`; impuesto = `8%`; monto = `1000 × 0.08 = 80`; total = `1000 + 80 = 1080` | `Impuesto=8%`, `Monto=$80.00`, `Total=$1080.00` | `Impuesto=8%`, `Monto=$80.00`, `Total=$1080.00` | Sí |
+| 4 | `$1000.00`, `false`, `false` | `!p && !q = true`; impuesto = `16%`; monto = `1000 × 0.16 = 160`; total = `1000 + 160 = 1160` | `Impuesto=16%`, `Monto=$160.00`, `Total=$1160.00` | `Impuesto=16%`, `Monto=$160.00`, `Total=$1160.00` | Sí |
+| 5 | `$2500.75`, `true`, `false` | `Impuesto=8%`; monto = `2500.75 × 0.08 = 200.06`; total = `2500.75 + 200.06 = 2700.81` | `Impuesto=8%`, `Monto=$200.06`, `Total=$2700.81` | `Impuesto=8%`, `Monto=$200.06`, `Total=$2700.81` | Sí |
+| 6 | `$3999.99`, `false`, `true` | `Impuesto=8%`; monto = `3999.99 × 0.08 = 319.9992`; total = `3999.99 + 319.9992 = 4319.9892` | `Impuesto=8%`, `Monto=$320.00`, `Total=$4319.99` | `Impuesto=8%`, `Monto=$320.00`, `Total=$4319.99` | Sí |
+| 7 | `$999.99`, `false`, `false` | `Impuesto=16%`; monto = `999.99 × 0.16 = 159.9984`; total = `999.99 + 159.9984 = 1159.9884` | `Impuesto=16%`, `Monto=$160.00`, `Total=$1159.99` | `Impuesto=16%`, `Monto=$160.00`, `Total=$1159.99` | Sí |
+| 8 | `$0.00`, `false`, `false` | `Impuesto=16%`; monto = `0 × 0.16 = 0`; total = `0 + 0 = 0` | `Impuesto=16%`, `Monto=$0.00`, `Total=$0.00` | `Impuesto=16%`, `Monto=$0.00`, `Total=$0.00` | Sí |
+| 9 | `$1000000.00`, `false`, `false` | `Impuesto=16%`; monto = `1000000 × 0.16 = 160000`; total = `1000000 + 160000 = 1160000` | `Impuesto=16%`, `Monto=$160000.00`, `Total=$1160000.00` | `Impuesto=16%`, `Monto=$160000.00`, `Total=$1160000.00` | Sí |
+| 10 | `$12345.67`, `true`, `true` | `p && q = true`; impuesto = `0%`; monto = `12345.67 × 0.00 = 0`; total = `12345.67 + 0 = 12345.67` | `Impuesto=0%`, `Monto=$0.00`, `Total=$12345.67` | `Impuesto=0%`, `Monto=$0.00`, `Total=$12345.67` | Sí |
+
+## Registro de observaciones y depuración
+
+- **Prueba de ambas condiciones verdaderas:** Se verificó que cuando el comprador es estudiante acreditado y el equipo pertenece al catálogo educativo, se aplica correctamente el 0% de impuesto.
+- **Prueba de la primera condición verdadera:** Se comprobó que cuando solamente el comprador es estudiante acreditado, se aplica el 8% de impuesto.
+- **Prueba de la segunda condición verdadera:** Se verificó que cuando solamente el equipo pertenece al catálogo educativo, se aplica el 8% de impuesto.
+- **Prueba de ambas condiciones falsas:** Se comprobó que cuando ninguna condición se cumple, el programa aplica correctamente el 16% de impuesto.
+- **Prueba de cantidades decimales:** Se verificó el cálculo del impuesto y del total con costos que contienen centavos, considerando el redondeo a dos cifras decimales.
+- **Prueba de costo igual a cero:** Se comprobó que el programa puede calcular el impuesto y el total cuando el costo del equipo es de $0.00.
+- **Prueba de cantidades grandes:** Se verificó que las operaciones financieras se realizan correctamente con costos elevados.
+- **Prueba de costo negativo (exploratoria):** Al ingresar un costo menor que cero, el programa debe rechazarlo mediante la validación correspondiente, ya que no se permiten costos negativos.
+
+**Conclusión de las pruebas:** Los diez casos permiten comprobar el funcionamiento del módulo financiero-lógico, verificando las cuatro combinaciones de las condiciones booleanas, el cálculo de los porcentajes de impuesto, el monto correspondiente y el total de la compra. También se consideran cantidades decimales, valores grandes y el costo igual a cero.
