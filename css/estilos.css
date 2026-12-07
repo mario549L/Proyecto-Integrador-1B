@@ -1,0 +1,404 @@
+/* =========================================================
+   SISTEMA CENTRAL TIC — ESTILOS TECNOLÓGICOS Y PROFESIONALES
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+    --bg-main: #0b1120;
+    --bg-card: #111827;
+    --bg-card-alt: #1e293b;
+    --bg-code: #060a14;
+    --accent-cyan: #06b6d4;
+    --accent-blue: #3b82f6;
+    --accent-glow: rgba(6, 182, 212, 0.18);
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --border-subtle: rgba(148, 163, 184, 0.16);
+    --border-accent: rgba(6, 182, 212, 0.45);
+    --success: #10b981;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-main);
+    background-image: 
+        radial-gradient(circle at 15% 10%, rgba(6, 182, 212, 0.09), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(59, 130, 246, 0.08), transparent 40%);
+    color: var(--text-primary);
+    line-height: 1.68;
+    font-size: 16px;
+}
+
+/* --- ENCABEZADO HERO --- */
+header {
+    background: linear-gradient(135deg, #090d16 0%, #0f172a 55%, #0c2438 100%);
+    border-bottom: 1px solid var(--border-accent);
+    padding: 3.5rem 1.5rem 2.8rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to right, rgba(6, 182, 212, 0.05) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+    pointer-events: none;
+}
+
+.badge-header {
+    display: inline-block;
+    background: rgba(6, 182, 212, 0.12);
+    color: var(--accent-cyan);
+    border: 1px solid var(--border-accent);
+    padding: 0.3rem 0.95rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+header h1 {
+    font-size: clamp(1.75rem, 3.5vw, 2.55rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(90deg, #ffffff 20%, #67e8f9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    max-width: 900px;
+    margin: 0 auto 0.75rem;
+}
+
+header p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+nav.navbar {
+    background: rgba(11, 17, 32, 0.88);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-subtle);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0.75rem 1rem;
+}
+
+nav.navbar ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.25rem;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+nav.navbar a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+nav.navbar a:hover {
+    color: var(--accent-cyan);
+    background: rgba(6, 182, 212, 0.1);
+}
+
+/* --- CONTENEDOR PRINCIPAL Y TARJETAS --- */
+main {
+    max-width: 1120px;
+    margin: 2.5rem auto;
+    padding: 0 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+section {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 2rem 2.25rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    transition: border-color 0.25s ease;
+}
+
+section:hover {
+    border-color: rgba(6, 182, 212, 0.32);
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1.15rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+h2::before {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 1.35rem;
+    background: linear-gradient(180deg, var(--accent-cyan), var(--accent-blue));
+    border-radius: 4px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #67e8f9;
+    margin: 1.85rem 0 0.85rem;
+    font-weight: 600;
+}
+
+h4 {
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin: 1.4rem 0 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+p {
+    color: #cbd5e1;
+    margin-bottom: 1rem;
+}
+
+/* --- LISTAS ESTILIZADAS --- */
+section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-top: 0.75rem;
+}
+
+section ul li {
+    background: rgba(30, 41, 59, 0.45);
+    border-left: 3px solid var(--accent-cyan);
+    padding: 0.9rem 1.15rem;
+    border-radius: 0 8px 8px 0;
+    color: #cbd5e1;
+}
+
+section ul li strong {
+    color: #ffffff;
+}
+
+code {
+    font-family: 'JetBrains Mono', monospace;
+    background: rgba(6, 182, 212, 0.12);
+    color: #67e8f9;
+    padding: 0.15rem 0.45rem;
+    border-radius: 5px;
+    font-size: 0.88em;
+}
+
+/* --- TABLAS RESPONSIVAS --- */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid var(--border-subtle);
+    margin: 1rem 0 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.92rem;
+    border: none;
+}
+
+thead {
+    background: linear-gradient(90deg, #0f172a, #16243d);
+}
+
+th {
+    color: var(--accent-cyan);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    padding: 0.95rem 1rem;
+    border-bottom: 1px solid var(--border-accent);
+    white-space: nowrap;
+}
+
+td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--border-subtle);
+    color: #e2e8f0;
+    vertical-align: middle;
+}
+
+tbody tr {
+    transition: background-color 0.18s ease;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(30, 41, 59, 0.28);
+}
+
+tbody tr:hover {
+    background-color: rgba(6, 182, 212, 0.08);
+}
+
+/* Fotos de integrantes */
+td img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--accent-cyan);
+    box-shadow: 0 0 12px var(--accent-glow);
+    display: block;
+}
+
+/* Enlaces */
+a {
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #a5f3fc;
+}
+
+/* --- BLOQUES DE CÓDIGO TIPO IDE --- */
+.code-window {
+    background: var(--bg-code);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 1rem 0 1.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.code-header {
+    background: #111827;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.code-dots {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.code-dots span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot-red { background: #ef4444; }
+.dot-yellow { background: #f59e0b; }
+.dot-green { background: #10b981; }
+
+.code-filename {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    margin-left: 0.5rem;
+}
+
+.copy-btn {
+    background: rgba(6, 182, 212, 0.12);
+    color: var(--accent-cyan);
+    border: 1px solid var(--border-accent);
+    padding: 0.25rem 0.7rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.copy-btn:hover {
+    background: var(--accent-cyan);
+    color: #090d16;
+}
+
+pre {
+    padding: 1.15rem 1.25rem;
+    overflow-x: auto;
+    max-height: 440px;
+    margin: 0;
+}
+
+pre code {
+    background: transparent;
+    color: #e2e8f0;
+    padding: 0;
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+/* Badge de validación en tablas */
+.badge-ok {
+    display: inline-block;
+    background: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 1.4rem 1.2rem;
+    }
+    header {
+        padding: 2.5rem 1rem 2rem;
+    }
+}
